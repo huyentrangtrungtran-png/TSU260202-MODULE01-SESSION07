@@ -1,0 +1,98 @@
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.flex-item {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(13, 124, 124);
+    color: white;
+    text-align: center;
+    line-height: 100px;
+}
+
+.flex-containerbocuc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.flex-bocuc {
+    width: calc( 25% - 20px);
+    /* diện tích tổng thể là 100% --> 4 ô 1 hàng thì mỗi ô là 25% và phải trừ đi khoảng cách gap ở trên */
+    height: 50px;
+    background-color: green;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 4px;
+}
+
+.flex-containergopcot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.flex-cot {
+    width: calc( 25% - 20px);
+    /* diện tích tổng thể là 100% --> 4 ô 1 hàng thì mỗi ô là 25% và phải trừ đi khoảng cách gap ở trên */
+    height: 50px;
+    background-color: green;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 4px;
+}
+
+.large {
+    width: calc(50% - 20px);
+}
+
+
+/* reset css mặc định */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* css trang web */
+
+.header {
+    height: 50px;
+    background-color: rgb(57, 93, 211);
+    color: white;
+    line-height: 50px;
+    margin-bottom: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 10px;
+    height: calc(100vh - 120px);
+}
+
+.sidebar {
+    width: 25%;
+    background-color: #2da72d;
+    color: white;
+}
+
+.content {
+    flex: 1;
+    background-color: #eb3434;
+    color: white;
+}
+
+.footer {
+    height: 50px;
+    background-color: purple;
+    margin-top: 10px;
+    color: white;
+}
